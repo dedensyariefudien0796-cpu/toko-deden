@@ -43,3 +43,6 @@ button {
 .wa {
   background-color: #25d366;
 }
+.keranjang button {
+  margin: 6px;
+}
